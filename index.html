@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101014">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="calculator-screen" id="calculatorScreen">
+      <header class="topbar">
+        <span class="brand-mark">CALC<span>+</span></span>
+        <span class="top-label">STANDARD CALCULATOR</span>
+      </header>
+
+      <div class="display">
+        <div class="expression" id="expression">Ready</div>
+        <div class="result" id="result">0</div>
+      </div>
+
+      <div class="keypad" id="keypad">
+        <button class="key utility" data-action="clear">AC</button>
+        <button class="key utility" data-action="sign">+/−</button>
+        <button class="key utility" data-action="percent">%</button>
+        <button class="key operator" data-value="÷">÷</button>
+
+        <button class="key" data-value="7">7</button>
+        <button class="key" data-value="8">8</button>
+        <button class="key" data-value="9">9</button>
+        <button class="key operator" data-value="×">×</button>
+
+        <button class="key" data-value="4">4</button>
+        <button class="key" data-value="5">5</button>
+        <button class="key" data-value="6">6</button>
+        <button class="key operator" data-value="−">−</button>
+
+        <button class="key" data-value="1">1</button>
+        <button class="key" data-value="2">2</button>
+        <button class="key" data-value="3">3</button>
+        <button class="key operator" data-value="+">+</button>
+
+        <button class="key zero" data-value="0">0</button>
+        <button class="key" data-value=".">.</button>
+        <button class="key equals" data-action="equals">=</button>
+      </div>
+      <p class="calculator-foot">A little math never hurt anybody.</p>
+    </section>
+
+    <section class="reveal-screen" id="revealScreen" aria-hidden="true">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+      <div class="grain"></div>
+
+      <div class="reveal-content">
+        <p class="eyebrow" id="eyebrow">CALCULATION COMPLETE</p>
+        <h1 id="songTitle">Lifetime</h1>
+        <p class="artist">BEN&amp;BEN</p>
+        <div class="thin-line"></div>
+
+        <div class="lyrics-area">
+          <p class="section-label" id="sectionLabel">PRE-CHORUS</p>
+          <div class="lyric-line" id="lyricLine">Some things stay with us.</div>
+        </div>
+
+        <div class="music-frame">
+          <div id="youtubePlayer"></div>
+        </div>
+
+        <p class="small-note" id="smallNote">Some answers lead to more questions.</p>
+        <button class="replay-button" id="replayButton">REPLAY THE MOMENT</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
